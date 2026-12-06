@@ -1,0 +1,13 @@
+{
+  "name": "portafolio-fernando",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portafolio personal de Fernando - Desarrollador Full Stack & Soporte IT",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i tailwind.src.css -o tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i tailwind.src.css -o tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
